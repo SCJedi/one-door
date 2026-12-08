@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="A friendly step-by-step guide that sets up a family system for passwords and accounts, one simple screen at a time.">
 <title>The guide</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 <style>
 html{font-size:21px}
 .wrap{max-width:720px;padding-top:8px}
@@ -51,7 +51,7 @@ html{font-size:21px}
 .gridpick .opt{margin:0;min-height:58px;font-size:.85rem}
 .quiet{font-family:Verdana,Geneva,Tahoma,sans-serif;font-size:.75rem;color:var(--soft)}
 .linkish{background:none;border:0;color:var(--accent);text-decoration:underline;font-size:.8rem;cursor:pointer;font-family:Verdana,Geneva,Tahoma,sans-serif;margin:6px 10px}
-#menu{background:var(--card);border:3px solid var(--line);border-radius:22px;padding:14px 20px;margin-top:12px}
+#menu{background:var(--card);border:3px solid var(--accent);border-radius:22px;padding:14px 20px;margin:0 0 14px}
 #menu button.ch{display:block;width:100%;text-align:left;font-family:Verdana,Geneva,Tahoma,sans-serif;font-size:.9rem;padding:12px;margin:6px 0;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 #menu button.ch[disabled]{opacity:.45;cursor:not-allowed}
 #menu a{display:inline-block;margin:4px 12px 4px 0;font-family:Verdana,Geneva,Tahoma,sans-serif;font-size:.8rem}
@@ -65,6 +65,7 @@ html{font-size:21px}
     <button type="button" id="menubtn">Menu</button>
   </div>
   <div id="prog"><div></div></div>
+  <div id="menu" class="hide"></div>
   <div id="stage" aria-live="polite">
     <div id="face" class="big"></div>
     <div id="body">
@@ -72,11 +73,10 @@ html{font-size:21px}
       <p>This guide needs JavaScript switched on in your browser.</p>
     </div>
   </div>
-  <div id="menu" class="hide"></div>
 </div>
-<script src="config.js"></script>
-<script src="common.js"></script>
-<script src="workbook.js"></script>
-<script src="wizard.js"></script>
+<script src="config.js?v=3"></script>
+<script src="common.js?v=3"></script>
+<script src="workbook.js?v=3"></script>
+<script src="wizard.js?v=3"></script>
 </body>
 </html>

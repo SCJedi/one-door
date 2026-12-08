@@ -705,7 +705,7 @@
      ["why.html", "Why this works"], ["plan.html", "The plan in full"], ["keeper.html", "Keepers' full walkthrough"], ["words.html", "What is...?"], ["setup.html", "Names"]]
       .forEach(function (p) { var a = el("a", "", p[1]); a.href = p[0]; m.appendChild(a); });
     m.classList.remove("hide");
-    m.scrollIntoView();
+    window.scrollTo(0, 0);
   });
 
   window.WIZ = { steps: steps, state: function () { return S; }, go: go, next: next };
