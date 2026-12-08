@@ -694,8 +694,10 @@
     CH.forEach(function (name, c) {
       var first = -1;
       steps.forEach(function (s, i) { if (first === -1 && s.ch === c && s.t !== "welcome" && usable(i)) { first = i; } });
-      var b = button((c + 1) + ". " + name, "ch", function () { go(first); });
-      b.disabled = first === -1 || first > S.reached;
+      var here = steps[idx()].ch === c && steps[idx()].t !== "welcome";
+      var label = (c + 1) + ". " + name + (here ? " (you are here)" : (first !== -1 && first > S.reached ? " (not reached yet)" : ""));
+      var b = button(label, "ch", function () { S.started = true; go(first); });
+      b.disabled = first === -1;
       m.appendChild(b);
     });
     m.appendChild(el("h3", "", "More pages"));
